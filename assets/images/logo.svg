@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 140" width="600" height="140">
+  <!-- Shield -->
+  <path d="M20 20 L70 20 L70 70 Q70 100 45 115 Q20 100 20 70 Z"
+        fill="#87CEEB" stroke="#10202b" stroke-width="3"/>
+  <!-- Graduation cap on shield -->
+  <path d="M30 55 L45 48 L60 55 L45 62 Z" fill="#FFDF00" stroke="#10202b" stroke-width="2"/>
+  <rect x="42" y="60" width="6" height="10" fill="#FFDF00" stroke="#10202b" stroke-width="1.5"/>
+  <line x1="58" y1="56" x2="58" y2="68" stroke="#10202b" stroke-width="2"/>
+  <!-- School name -->
+  <text x="90" y="55" font-family="Poppins, Arial, sans-serif" font-size="30" font-weight="800" fill="#10202b" letter-spacing="1">MUHURI MUCHIRI</text>
+  <text x="90" y="90" font-family="Poppins, Arial, sans-serif" font-size="22" font-weight="600" fill="#87CEEB" letter-spacing="3">SENIOR SCHOOL</text>
+  <!-- Tagline -->
+  <text x="90" y="118" font-family="Poppins, Arial, sans-serif" font-size="11" font-weight="500" fill="#10202b" letter-spacing="1.5">NURTURING COMPETENCY FOR A BETTER TOMORROW</text>
+</svg>

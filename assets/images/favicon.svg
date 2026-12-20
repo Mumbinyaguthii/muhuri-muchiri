@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Shield -->
+  <path d="M8 8 L56 8 L56 36 Q56 52 32 60 Q8 52 8 36 Z"
+        fill="#87CEEB" stroke="#10202b" stroke-width="2.5"/>
+  <!-- Graduation cap -->
+  <path d="M16 28 L32 20 L48 28 L32 36 Z"
+        fill="#FFDF00" stroke="#10202b" stroke-width="2"/>
+  <rect x="29" y="34" width="6" height="11"
+        fill="#FFDF00" stroke="#10202b" stroke-width="1.5"/>
+  <line x1="46" y1="29" x2="46" y2="42"
+        stroke="#10202b" stroke-width="2"/>
+</svg>
