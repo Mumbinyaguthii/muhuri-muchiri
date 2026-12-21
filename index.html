@@ -143,57 +143,64 @@
   </section>
 
   <!-- About preview + stats -->
-  <section class="our-facts">
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-6">
-          <div class="row">
-            <div class="col-lg-12">
-              <h2>About <em>Muhuri Muchiri</em></h2>
-              <p style="color:#fff; margin-top:15px;">Formerly known as Muhuri Muchiri Secondary School, the institution has played a vital role in Nairobi's education sector and today maintains its status as a C2 Public senior school.</p>
-            </div>
-            <div class="col-lg-6">
-              <div class="row">
-                <div class="col-12">
-                  <div class="count-area-content percentage">
-                    <div class="count-digit">20409002</div>
-                    <div class="count-title">KNEC Code</div>
-                  </div>
-                </div>
-                <div class="col-12">
-                  <div class="count-area-content">
-                    <div class="count-digit">TTS9</div>
-                    <div class="count-title">UIC Code</div>
-                  </div>
+<section class="our-facts">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- LEFT: heading + 4 cards -->
+      <div class="col-lg-6">
+        <div class="row">
+          <div class="col-lg-12">
+            <h2>About <em>Muhuri Muchiri</em></h2>
+            <p style="color:#fff; margin-top:15px;">Formerly known as Muhuri Muchiri Secondary School, the institution has played a vital role in Nairobi's education sector and today maintains its status as a C2 Public senior school.</p>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="row">
+              <div class="col-12">
+                <div class="count-area-content percentage">
+                  <div class="count-digit">20409002</div>
+                  <div class="count-title">KNEC Code</div>
                 </div>
               </div>
-            </div>
-            <div class="col-lg-6">
-              <div class="row">
-                <div class="col-12">
-                  <div class="count-area-content new-students">
-                    <div class="count-digit">6581</div>
-                    <div class="count-title">Serial Number</div>
-                  </div>
-                </div>
-                <div class="col-12">
-                  <div class="count-area-content">
-                    <div class="count-digit">C2</div>
-                    <div class="count-title">School Cluster</div>
-                  </div>
+              <div class="col-12">
+                <div class="count-area-content">
+                  <div class="count-digit">TTS9</div>
+                  <div class="count-title">UIC Code</div>
                 </div>
               </div>
             </div>
           </div>
-        </div>
-        <div class="col-lg-6 align-self-center">
-          <div class="about-photo">
-            <img src="assets/images/course-01.jpg" alt="Muhuri Muchiri Senior School">
+
+          <div class="col-lg-6">
+            <div class="row">
+              <div class="col-12">
+                <div class="count-area-content new-students">
+                  <div class="count-digit">6581</div>
+                  <div class="count-title">Serial Number</div>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="count-area-content">
+                  <div class="count-digit">C2</div>
+                  <div class="count-title">School Cluster</div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
+
+      <!-- RIGHT: photo -->
+      <div class="col-lg-6">
+        <div class="about-photo">
+          <img src="assets/images/course-01.jpg" alt="Muhuri Muchiri Senior School">
+        </div>
+      </div>
+
     </div>
-  </section>
+  </div>
+</section>
 
   <!-- CTA + FAQ -->
   <section class="apply-now" id="apply">
@@ -363,53 +370,51 @@
   </script>
 
   <script>
-    (function initAccordion() {
-      function setup() {
-        var groups = document.querySelectorAll('.accordions');
-        if (!groups.length) return;
+  (function () {
+    function setupAccordions() {
+      var groups = document.querySelectorAll('.accordions');
+      groups.forEach(function (group) {
+        var heads = group.querySelectorAll('.accordion-head');
+        var bodies = group.querySelectorAll('.accordion-body');
 
-        groups.forEach(function (group) {
-          var heads = group.querySelectorAll('.accordion-head');
-          var bodies = group.querySelectorAll('.accordion-body');
+        bodies.forEach(function (b) {
+          b.style.height = '0px';
+          b.style.overflow = 'hidden';
+        });
 
-          bodies.forEach(function (b) {
-            b.style.height = '0px';
-            b.style.overflow = 'hidden';
-          });
+        heads.forEach(function (head) {
+          // Remove any previous handler by cloning (safe approach)
+          var newHead = head.cloneNode(true);
+          head.parentNode.replaceChild(newHead, head);
 
-          heads.forEach(function (head) {
-            if (head.dataset.bound === '1') return;
-            head.dataset.bound = '1';
-            head.style.cursor = 'pointer';
+          newHead.addEventListener('click', function (e) {
+            e.preventDefault();
+            e.stopPropagation();
 
-            head.addEventListener('click', function (e) {
-              e.preventDefault();
-              e.stopPropagation();
-              var body = this.nextElementSibling;
-              var isOpen = this.classList.contains('is-open');
+            var body = this.nextElementSibling;
+            var isOpen = this.classList.contains('is-open');
 
-              heads.forEach(function (h) {
-                h.classList.remove('is-open');
-                var b = h.nextElementSibling;
-                if (b) b.style.height = '0px';
-              });
-
-              if (!isOpen && body) {
-                this.classList.add('is-open');
-                body.style.height = body.scrollHeight + 'px';
-              }
+            heads.forEach(function (h) {
+              h.classList.remove('is-open');
+              var b = h.nextElementSibling;
+              if (b) b.style.height = '0px';
             });
+
+            if (!isOpen && body) {
+              this.classList.add('is-open');
+              body.style.height = body.scrollHeight + 'px';
+            }
           });
         });
-      }
+      });
+    }
 
-      if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', setup);
-      } else {
-        setup();
-      }
-      setTimeout(setup, 200);
-    })();
-  </script>
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', setupAccordions);
+    } else {
+      setupAccordions();
+    }
+  })();
+</script>
 </body>
 </html>

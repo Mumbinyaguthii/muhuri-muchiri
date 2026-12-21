@@ -59,7 +59,6 @@
       </div>
   </header>
 
-  <!-- Page Banner -->
     <!-- Page Banner (image) -->
   <section class="section main-banner" id="top" data-section="section1" style="background-image: url('assets/images/about-hero.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat;">
       <div class="video-overlay header-text">
@@ -227,7 +226,7 @@
               <li><h6>KNEC Code</h6><span>20409002</span></li>
               <li><h6>UIC Code</h6><span>TTS9</span></li>
               <li><h6>Location</h6><span>Njiru Sub-County, Nairobi County, Kenya</span></li>
-              <li><h6>Website</h6><span>www.muhurimuchiri.ac.ke</span></li>
+              <li><h6>Website</h6><span>muhurimuchirihigh.sc.ke</span></li>
             </ul>
           </div>
         </div>
@@ -240,7 +239,7 @@
   </section>
 
   <!-- Scripts (tabs.js removed — it conflicted with the FAQ accordion) -->
-    <script src="vendor/jquery/jquery.min.js"></script>
+      <script src="vendor/jquery/jquery.min.js"></script>
   <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="assets/js/isotope.min.js"></script>
   <script src="assets/js/owl-carousel.js"></script>
@@ -249,54 +248,52 @@
   <script src="assets/js/slick-slider.js"></script>
   <script src="assets/js/custom.js"></script>
 
-  <script>
-    (function initAccordion() {
-      function setup() {
-        var groups = document.querySelectorAll('.accordions');
-        if (!groups.length) return;
+ <script>
+  (function () {
+    function setupAccordions() {
+      var groups = document.querySelectorAll('.accordions');
+      groups.forEach(function (group) {
+        var heads = group.querySelectorAll('.accordion-head');
+        var bodies = group.querySelectorAll('.accordion-body');
 
-        groups.forEach(function (group) {
-          var heads = group.querySelectorAll('.accordion-head');
-          var bodies = group.querySelectorAll('.accordion-body');
+        bodies.forEach(function (b) {
+          b.style.height = '0px';
+          b.style.overflow = 'hidden';
+        });
 
-          bodies.forEach(function (b) {
-            b.style.height = '0px';
-            b.style.overflow = 'hidden';
-          });
+        heads.forEach(function (head) {
+          // Remove any previous handler by cloning (safe approach)
+          var newHead = head.cloneNode(true);
+          head.parentNode.replaceChild(newHead, head);
 
-          heads.forEach(function (head) {
-            if (head.dataset.bound === '1') return;
-            head.dataset.bound = '1';
-            head.style.cursor = 'pointer';
+          newHead.addEventListener('click', function (e) {
+            e.preventDefault();
+            e.stopPropagation();
 
-            head.addEventListener('click', function (e) {
-              e.preventDefault();
-              e.stopPropagation();
-              var body = this.nextElementSibling;
-              var isOpen = this.classList.contains('is-open');
+            var body = this.nextElementSibling;
+            var isOpen = this.classList.contains('is-open');
 
-              heads.forEach(function (h) {
-                h.classList.remove('is-open');
-                var b = h.nextElementSibling;
-                if (b) b.style.height = '0px';
-              });
-
-              if (!isOpen && body) {
-                this.classList.add('is-open');
-                body.style.height = body.scrollHeight + 'px';
-              }
+            heads.forEach(function (h) {
+              h.classList.remove('is-open');
+              var b = h.nextElementSibling;
+              if (b) b.style.height = '0px';
             });
+
+            if (!isOpen && body) {
+              this.classList.add('is-open');
+              body.style.height = body.scrollHeight + 'px';
+            }
           });
         });
-      }
+      });
+    }
 
-      if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', setup);
-      } else {
-        setup();
-      }
-      setTimeout(setup, 200);
-    })();
-  </script>
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', setupAccordions);
+    } else {
+      setupAccordions();
+    }
+  })();
+</script>
 </body>
 </html>
