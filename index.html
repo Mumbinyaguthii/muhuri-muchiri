@@ -192,11 +192,18 @@
       </div>
 
       <!-- RIGHT: photo -->
-      <div class="col-lg-6">
-        <div class="about-photo">
-          <img src="assets/images/course-01.jpg" alt="Muhuri Muchiri Senior School">
+              <!-- RIGHT: YouTube video -->
+        <div class="col-lg-6">
+          <div class="about-video">
+            <iframe
+              src="https://www.youtube.com/embed/Qgwofl5COtY?rel=0&modestbranding=1"
+              title="Muhuri Muchiri Senior School"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
         </div>
-      </div>
 
     </div>
   </div>
@@ -413,6 +420,43 @@
       document.addEventListener('DOMContentLoaded', setupAccordions);
     } else {
       setupAccordions();
+    }
+  })();
+</script>
+
+<script>
+  /* Force static values on school code cards — no counting */
+  (function () {
+    function setStatic() {
+      var values = {
+        'KNEC Code': '20409002',
+        'UIC Code': 'TTS9',
+        'Serial Number': '6581',
+        'School Cluster': 'C2'
+      };
+      document.querySelectorAll('.count-area-content').forEach(function (card) {
+        var titleEl = card.querySelector('.count-title');
+        var digitEl = card.querySelector('.count-digit');
+        if (titleEl && digitEl) {
+          var key = titleEl.textContent.trim();
+          if (values[key]) {
+            digitEl.textContent = values[key];
+          }
+        }
+      });
+    }
+
+    // Run immediately, then keep re-applying to beat any counter script
+    setStatic();
+    document.addEventListener('DOMContentLoaded', setStatic);
+    setTimeout(setStatic, 100);
+    setTimeout(setStatic, 500);
+    setTimeout(setStatic, 1500);
+
+    // Also kill any interval the counter may have started
+    var maxId = setTimeout(function () {}, 0);
+    for (var i = 0; i <= maxId; i++) {
+      clearInterval(i);
     }
   })();
 </script>
