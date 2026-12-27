@@ -3,10 +3,10 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="Gallery - Muhuri Muchiri Senior School campus, events and student life.">
-    <meta name="author" content="Muhuri Muchiri Senior School">
+    <meta name="description" content="Gallery - Muhuri Muchiri Boys High School campus, events and student life.">
+    <meta name="author" content="Muhuri Muchiri Boys High School">
     <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
-    <title>Gallery | Muhuri Muchiri Senior School</title>
+    <title>Gallery | Muhuri Muchiri Boys High School</title>
     <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
     <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/fontawesome.css">
@@ -44,7 +44,7 @@
               <div class="col-12">
                   <nav class="main-nav">
                       <a href="index.html" class="logo">
-                      <img src="assets/images/logo.svg" alt="Muhuri Muchiri Senior School" style="height:55px; width:auto;">
+                      <img src="assets/images/logo.svg" alt="Muhuri Muchiri Boys High School" style="height:55px; width:auto;">
                       </a>
                       <ul class="nav">
                           <li><a href="index.html">Home</a></li>
@@ -68,7 +68,7 @@
                 <div class="caption">
                   <h6>Explore our campus</h6>
                   <h2><em>Gallery</em></h2>
-                  <p>Photos and videos of Muhuri Muchiri Senior School — campus, events, sports and student life.</p>
+                  <p>Photos and videos of Muhuri Muchiri Boys High School — school, events, sports and student life.</p>
                 </div>
               </div>
             </div>
@@ -88,7 +88,7 @@
         <div class="col-lg-6">
           <div class="video-embed">
             <iframe src="https://www.youtube.com/embed/Qgwofl5COtY?rel=0&modestbranding=1"
-              title="Muhuri Muchiri Senior School Video 1"
+              title="Muhuri Muchiri Boys High School Video 1"
               frameborder="0"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
               allowfullscreen></iframe>
@@ -100,6 +100,7 @@
               <source src="video/about-2.mp4" type="video/mp4">
               Your browser does not support the video tag.
             </video>
+            <p class="video-caption">Students at Muhuri Muchiri Boys High School celebrating with the best-performing student, Shalom Wambua Mumbo 2025 results</p>
           </div>
         </div>
         <div class="col-lg-6">
@@ -108,6 +109,7 @@
               <source src="video/about-3.mp4" type="video/mp4">
               Your browser does not support the video tag.
             </video>
+            <p class="video-caption">Students at Muhuri Muchiri Boys High School celebrating with the best-performing student, Shalom Wambua Mumbo 2025 results</p>
           </div>
         </div>
       </div>
@@ -171,7 +173,7 @@
       </div>
     </div>
     <div class="footer">
-      <p>Copyright © 2025 Muhuri Muchiri Senior School. All Rights Reserved.
+      <p>Copyright © 2025 Muhuri Muchiri Boys High School. All Rights Reserved.
           <br>Design: <a href="https://clytechnologies.com/" target="_parent">CLY Technologies</a></p>
     </div>
   </section>
@@ -185,5 +187,28 @@
   <script src="assets/js/video.js"></script>
   <script src="assets/js/slick-slider.js"></script>
   <script src="assets/js/custom.js"></script>
+
+  <script>
+  /* ---- Mobile hamburger toggle ---- */
+  document.addEventListener('DOMContentLoaded', function () {
+    var trigger = document.querySelector('.menu-trigger');
+    var nav = document.querySelector('.main-nav .nav');
+    if (!trigger || !nav) return;
+
+    trigger.addEventListener('click', function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      trigger.classList.toggle('active');
+      nav.classList.toggle('open');
+    });
+
+    nav.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', function () {
+        trigger.classList.remove('active');
+        nav.classList.remove('open');
+      });
+    });
+  });
+</script>
 </body>
 </html>

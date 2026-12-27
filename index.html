@@ -3,10 +3,10 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="Muhuri Muchiri Senior School - C2 Public Boys Boarding School in Njiru, Nairobi. CBC Senior School offering STEM, Social Sciences, and Arts & Sports pathways.">
-    <meta name="author" content="Muhuri Muchiri Senior School">
+    <meta name="description" content="Muhuri Muchiri Boys High School - C2 Public Boys Boarding School in Njiru, Nairobi. CBC Senior School offering STEM, Social Sciences, and Arts & Sports pathways.">
+    <meta name="author" content="Muhuri Muchiri Boys High School">
     <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
-    <title>Muhuri Muchiri Senior School | Home</title>
+    <title>Muhuri Muchiri Boys High School | Home</title>
     <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
     <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/fontawesome.css">
@@ -46,7 +46,7 @@
               <div class="col-12">
                   <nav class="main-nav">
                       <a href="index.html" class="logo">
-                      <img src="assets/images/logo.svg" alt="Muhuri Muchiri Senior School" style="height:55px; width:auto;">
+                      <img src="assets/images/logo.svg" alt="Muhuri Muchiri Boys High School" style="height:55px; width:auto;">
                       </a>
                       <ul class="nav">
                           <li class="scroll-to-section"><a href="index.html" class="active">Home</a></li>
@@ -69,7 +69,7 @@
             frameborder="0"
             allow="autoplay; encrypted-media"
             allowfullscreen
-            title="Muhuri Muchiri Senior School">
+            title="Muhuri Muchiri Boys High School">
         </iframe>
     </div>
     <div class="video-overlay header-text">
@@ -78,7 +78,7 @@
             <div class="col-lg-12">
               <div class="caption">
                 <h6>Welcome to</h6>
-                <h2><em>Muhuri Muchiri</em> Senior School</h2>
+                <h2><em>Muhuri Muchiri</em> Boys High School</h2>
                 <p>Nurturing Competency for a Better Tomorrow. A C2 Public Boys Boarding School in Njiru Sub-County, Nairobi County, hosting Grades 10, 11 and 12 under the Competency Based Curriculum.</p>
                 <div class="main-button-red">
                     <div class="scroll-to-section"><a href="about.html">Learn More</a></div>
@@ -152,7 +152,7 @@
         <div class="row">
           <div class="col-lg-12">
             <h2>About <em>Muhuri Muchiri</em></h2>
-            <p style="color:#fff; margin-top:15px;">Formerly known as Muhuri Muchiri Secondary School, the institution has played a vital role in Nairobi's education sector and today maintains its status as a C2 Public senior school.</p>
+            <p style="color:#fff; margin-top:15px;">Formerly known as Muhuri Muchiri secondary School, the institution has played a vital role in Nairobi's education sector and today maintains its status as a C2 Public senior school.</p>
           </div>
 
           <div class="col-lg-6">
@@ -218,7 +218,7 @@
             <div class="col-lg-12">
               <div class="item">
                 <div class="section-heading">
-                  <h3><em>MUHURI MUCHIRI SENIOR SCHOOL</em></h3>
+                  <h3><em>MUHURI MUCHIRI BOYS HIGH SCHOOL</em></h3>
                 </div>
                 <p>Admissions are open for Grades 10, 11 and 12. Be part of a vibrant C2 Public Boys Boarding School in Njiru, Nairobi.</p>
                 <div class="main-button-red">
@@ -248,7 +248,7 @@
                 </div>
                 <div class="accordion-body">
                     <div class="content">
-                        <p>Muhuri Muchiri Senior School offers Senior School Grades 10, 11 and 12.</p>
+                        <p>Muhuri Muchiri Boys High School offers Senior School Grades 10, 11 and 12.</p>
                     </div>
                 </div>
             </article>
@@ -259,7 +259,7 @@
                 </div>
                 <div class="accordion-body">
                     <div class="content">
-                        <p>Yes, Muhuri Muchiri Senior School is a Boarding institution.</p>
+                        <p>Yes, Muhuri Muchiri Boys High School is a Boarding institution.</p>
                     </div>
                 </div>
             </article>
@@ -270,7 +270,7 @@
                 </div>
                 <div class="accordion-body">
                     <div class="content">
-                        <p>Muhuri Muchiri Senior School is a Boys school.</p>
+                        <p>Muhuri Muchiri Boys High School is a Boys school.</p>
                     </div>
                 </div>
             </article>
@@ -281,7 +281,7 @@
                 </div>
                 <div class="accordion-body">
                     <div class="content">
-                        <p>Muhuri Muchiri Senior School is a Public institution.</p>
+                        <p>Muhuri Muchiri Boys High School is a Public institution.</p>
                     </div>
                 </div>
             </article>
@@ -334,7 +334,7 @@
       </div>
     </div>
     <div class="footer">
-      <p>Copyright © 2025 Muhuri Muchiri Senior School. All Rights Reserved.
+      <p>Copyright © 2025 Muhuri Muchiri Boys High School. All Rights Reserved.
           <br>Design: <a href="https://clytechnologies.com/" target="_parent">CLY Technologies</a></p>
     </div>
   </section>
@@ -459,6 +459,29 @@
       clearInterval(i);
     }
   })();
+</script>
+
+<script>
+  /* ---- Mobile hamburger toggle ---- */
+  document.addEventListener('DOMContentLoaded', function () {
+    var trigger = document.querySelector('.menu-trigger');
+    var nav = document.querySelector('.main-nav .nav');
+    if (!trigger || !nav) return;
+
+    trigger.addEventListener('click', function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      trigger.classList.toggle('active');
+      nav.classList.toggle('open');
+    });
+
+    nav.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', function () {
+        trigger.classList.remove('active');
+        nav.classList.remove('open');
+      });
+    });
+  });
 </script>
 </body>
 </html>

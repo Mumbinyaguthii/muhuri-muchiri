@@ -3,10 +3,10 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="Contact Muhuri Muchiri Senior School - Njiru Sub-County, Nairobi County, Kenya.">
-    <meta name="author" content="Muhuri Muchiri Senior School">
+    <meta name="description" content="Contact Muhuri Muchiri Boys High School - Njiru Sub-County, Nairobi County, Kenya.">
+    <meta name="author" content="Muhuri Muchiri Boys High School">
     <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
-    <title>Contact Us | Muhuri Muchiri Senior School</title>
+    <title>Contact Us | Muhuri Muchiri Boys High School</title>
     <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
     <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/fontawesome.css">
@@ -44,7 +44,7 @@
               <div class="col-12">
                   <nav class="main-nav">
                       <a href="index.html" class="logo">
-                      <img src="assets/images/logo.svg" alt="Muhuri Muchiri Senior School" style="height:55px; width:auto;">
+                      <img src="assets/images/logo.svg" alt="Muhuri Muchiri Boys High School" style="height:55px; width:auto;">
                        </a>
                       <ul class="nav">
                           <li><a href="index.html">Home</a></li>
@@ -68,7 +68,7 @@
                 <div class="caption">
                   <h6>Get to know us</h6>
                   <h2>Contact <em>Us</em></h2>
-                  <p>Muhuri Muchiri Senior School — a C2 Public Boys Boarding School in Njiru Sub-County, Nairobi County.</p>
+                  <p>Muhuri Muchiri Boys High School — a C2 Public Boys Boarding School in Njiru Sub-County, Nairobi County.</p>
                 </div>
               </div>
             </div>
@@ -135,7 +135,7 @@
 </div>
 
     <div class="footer">
-      <p>Copyright © 2025 Muhuri Muchiri Senior School. All Rights Reserved.
+      <p>Copyright © 2025 Muhuri Muchiri Boys High School. All Rights Reserved.
           <br>Design: <a href="https://clytechnologies.com/" target="_parent">CLY Technologies</a></p>
     </div>
   </section>
@@ -149,5 +149,28 @@
   <script src="assets/js/video.js"></script>
   <script src="assets/js/slick-slider.js"></script>
   <script src="assets/js/custom.js"></script>
+
+  <script>
+  /* ---- Mobile hamburger toggle ---- */
+  document.addEventListener('DOMContentLoaded', function () {
+    var trigger = document.querySelector('.menu-trigger');
+    var nav = document.querySelector('.main-nav .nav');
+    if (!trigger || !nav) return;
+
+    trigger.addEventListener('click', function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      trigger.classList.toggle('active');
+      nav.classList.toggle('open');
+    });
+
+    nav.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', function () {
+        trigger.classList.remove('active');
+        nav.classList.remove('open');
+      });
+    });
+  });
+</script>
 </body>
 </html>
