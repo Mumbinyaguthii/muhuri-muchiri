@@ -185,7 +185,7 @@ Header
 .background-header .main-nav .nav li a { color: #ffffff!important; }
 .background-header .logo,
 .background-header .main-nav .nav li a { color: #ffffff!important; }
-.background-header .main-nav .nav li:hover a { color: #FFDF00!important; }
+.background-header .main-nav .nav li:hover a { color: #ffffff!important; }
 .background-header .nav li a.active { color: #87CEEB!important; }
 
 .header-area {
@@ -1011,6 +1011,12 @@ section.contact-us .right-info ul li:last-child {
   margin: 0;
   background: rgba(255,255,255,0.06);
   border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.main-button-red a:hover,
+.main-button-yellow a:hover {
+  background-color: #87CEEB !important;  /* stay sky blue */
+  color: #10202b !important;
 }
 
 /* ===== Responsive ===== */
